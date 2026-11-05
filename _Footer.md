@@ -1,0 +1,1 @@
+*A copy of the repository's [docs folder](https://github.com/Gooseankles/cirrus-watch/tree/main/docs), written by `scripts/wiki-sync.mjs` after every change on main. Changes belong there; edits made here are overwritten by the next run.*
